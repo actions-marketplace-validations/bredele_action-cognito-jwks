@@ -6,7 +6,7 @@ GitHub Action to fetch AWS Cognito JWKS (JSON Web Key Set) keys from the well-kn
 
 ```yaml
 - name: Fetch Cognito JWKS
-  uses: your-username/action-cognito-jwks@v1
+  uses: bredele/action-cognito-jwks@v1
   with:
     region: us-east-1
     user-pool-id: us-east-1_XXXXXXXXX
@@ -44,7 +44,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Get Cognito JWKS
-        uses: your-username/action-cognito-jwks@v1
+        uses: bredele/action-cognito-jwks@v1
         with:
           region: us-east-1
           user-pool-id: us-east-1_ABCDEFGHI
