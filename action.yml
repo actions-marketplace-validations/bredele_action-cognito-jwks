@@ -1,0 +1,27 @@
+name: 'Cognito JWKS Fetcher'
+description: 'Fetch AWS Cognito JWKS keys from the well-known endpoint'
+author: 'Olivier Wietrich'
+
+inputs:
+  region:
+    description: 'AWS region where the Cognito User Pool is located'
+    required: true
+  user-pool-id:
+    description: 'AWS Cognito User Pool ID'
+    required: true
+
+outputs:
+  jwks:
+    description: 'Complete JWKS JSON response as a string'
+  keys:
+    description: 'Array of JWK keys as a JSON string'
+  url:
+    description: 'The JWKS endpoint URL that was fetched'
+
+runs:
+  using: 'node20'
+  main: 'dist/cjs/index.js'
+
+branding:
+  icon: 'key'
+  color: 'blue'
