@@ -23,5 +23,5 @@ runs:
   main: 'dist/cjs/index.js'
 
 branding:
-  icon: 'key'
+  icon: 'arrow-up'
   color: 'blue'
